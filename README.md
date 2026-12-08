@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://shreydadheech.tech"><img src="https://img.shields.io/badge/site-shreydadheech.tech-0A0A0A?style=flat-square" alt="Website"></a>
-  <img src="https://img.shields.io/badge/based%20in-India-0A0A0A?style=flat-square" alt="India">
-  <img src="https://img.shields.io/badge/building-solo-0A0A0A?style=flat-square" alt="Solo">
+  <a href="https://shreydadheech.tech"><img src="https://img.shields.io/badge/shreydadheech.tech-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://instagram.com/shreydecodes"><img src="https://img.shields.io/badge/@shreydecodes-0A0A0A?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://github.com/shreyanshdadheech?tab=repositories"><img src="https://img.shields.io/badge/repositories-0A0A0A?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
 </p>
 
 ---
@@ -62,6 +62,15 @@ Verify rather than assume. Every number in anything I publish is checked against
 Pull requests on anything of mine, including very small ones. Issues with a reproduction are always welcome.
 
 Collaboration on developer tooling, 3D on the web, and MCP servers.
+
+---
+
+## Elsewhere
+
+| Where | What is there |
+|---|---|
+| [shreydadheech.tech](https://shreydadheech.tech) | Site, work and the paid kits |
+| [@shreydecodes](https://instagram.com/shreydecodes) | Short videos explaining how things actually work |
 
 ---
 
