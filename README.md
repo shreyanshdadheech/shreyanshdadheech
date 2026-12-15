@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://shreydadheech.tech"><img src="https://img.shields.io/badge/shreydadheech.tech-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="https://instagram.com/shreydecodes"><img src="https://img.shields.io/badge/@shreydecodes-0A0A0A?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://instagram.com/shreyanshdadheech"><img src="https://img.shields.io/badge/@shreyanshdadheech-0A0A0A?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="https://github.com/shreyanshdadheech?tab=repositories"><img src="https://img.shields.io/badge/repositories-0A0A0A?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
 </p>
 
