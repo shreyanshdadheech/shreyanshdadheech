@@ -24,6 +24,10 @@
 
 ## Featured work
 
+### [pc-build-skill](https://github.com/shreyanshdadheech/pc-build-skill) &nbsp;`Claude skill` `Hardware`
+
+A Claude skill that coaches a first time builder from the boxes on the table to a working Windows desktop: where every cable goes, both front panel pin layouts, case fan hubs, BIOS settings, Windows 11 and troubleshooting by symptom. It reads photos of your own parts and the board's own manual, and stops you before the six mistakes that can actually damage something. Written from my own build, with my photos and diagrams.
+
 ### [ReelKit](https://github.com/shreyanshdadheech/reelkit) &nbsp;`Python` `ffmpeg` `Whisper` `Pillow`
 
 Offline command line tools for short vertical video. Word timed captions in four styles, EBU R128 loudness normalisation to -14 LUFS, free stock image and b-roll search across Wikimedia, Openverse, NASA and the Internet Archive, and a checker that tells you what is wrong with a video before you post it. No API keys, no account, no subscription. Runs on CUDA or Apple silicon.
@@ -50,6 +54,23 @@ A set of focused tools that find the right companies and the right people from p
 
 - **[b2b-outreach-automation](https://github.com/shreyanshdadheech/b2b-outreach-automation)** scrapes contacts from 30+ directories, drafts AI email sequences and runs multi step campaigns with reply tracking.
 - **[linkedin-outreach-automation](https://github.com/shreyanshdadheech/linkedin-outreach-automation)** is a macOS desktop app for human paced, LLM drafted LinkedIn outreach with hard safety limits (and an honest note on the real risks).
+
+---
+
+## Open source
+
+Recent pull requests to projects I use. Each one reproduces the bug first, adds a regression test, and passes the project's own linters.
+
+| Project | Pull request |
+|---|---|
+| [reflex-dev/reflex](https://github.com/reflex-dev/reflex) | [Fix a flaky CLI test caused by a log level leaking between tests](https://github.com/reflex-dev/reflex/pull/8315) |
+| [encode/httpx](https://github.com/encode/httpx) | [`Headers.__eq__` returns False for non-iterable operands instead of raising](https://github.com/encode/httpx/pull/3928) |
+| [jd/tenacity](https://github.com/jd/tenacity) | [`wait_chain` passes `retry_state` positionally](https://github.com/jd/tenacity/pull/795) |
+| [theskumar/python-dotenv](https://github.com/theskumar/python-dotenv) | [`set_key` quotes values with line breaks, so the file is never corrupted](https://github.com/theskumar/python-dotenv/pull/781) |
+| [hgrecco/pint](https://github.com/hgrecco/pint) | [Empty parentheses raise `DefinitionSyntaxError`, not `AssertionError`](https://github.com/hgrecco/pint/pull/2619) |
+| [zerodha/pykiteconnect](https://github.com/zerodha/pykiteconnect) | [Remove the `six` dependency](https://github.com/zerodha/pykiteconnect/pull/263) |
+| [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | [Honor Global Privacy Control](https://github.com/unclecode/crawl4ai/pull/2707) |
+| [speedyapply/JobSpy](https://github.com/speedyapply/JobSpy) | [Four scraper fixes: Indeed, Google, ZipRecruiter, HelloWork](https://github.com/speedyapply/JobSpy/pulls?q=is%3Apr+author%3Ashreyanshdadheech) |
 
 ---
 
