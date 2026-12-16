@@ -63,7 +63,7 @@ Recent pull requests to projects I use. Each one reproduces the bug first, adds 
 
 | Project | Pull request |
 |---|---|
-| [medplum/medplum](https://github.com/medplum/medplum) | [Check unchanged references in linear time: 700 ms to 12 ms on large memberships](https://github.com/medplum/medplum/pull/11864) |
+| [medplum/medplum](https://github.com/medplum/medplum) | [Linear-time reference check, 700 ms to 12 ms on large memberships (proposed fix, awaiting maintainer label)](https://github.com/medplum/medplum/issues/11862) |
 | [reflex-dev/reflex](https://github.com/reflex-dev/reflex) | [Fix a flaky CLI test caused by a log level leaking between tests](https://github.com/reflex-dev/reflex/pull/8315) |
 | [encode/httpx](https://github.com/encode/httpx) | [`Headers.__eq__` returns False for non-iterable operands instead of raising](https://github.com/encode/httpx/pull/3928) |
 | [jd/tenacity](https://github.com/jd/tenacity) | [`wait_chain` passes `retry_state` positionally](https://github.com/jd/tenacity/pull/795) |
